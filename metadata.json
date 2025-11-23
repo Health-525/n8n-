@@ -1,0 +1,5 @@
+{
+  "name": "Copy of n8n Node Optimizer",
+  "description": "An intelligent tool powered by Gemini to optimize and modify n8n Execute Command nodes, specifically tailored for yt-dlp and media workflows.",
+  "requestFramePermissions": []
+}
